@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Love Bunga</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#0f172a;
+overflow:hidden;
+}
+
+.love{
+font-size:28px;
+line-height:28px;
+white-space:pre;
+animation:masuk 2s ease-out, denyut 2s ease-in-out infinite 2s;
+}
+
+@keyframes masuk{
+0%{
+opacity:0;
+transform:translateY(80px) scale(0);
+}
+
+100%{
+opacity:1;
+transform:translateY(0) scale(1);
+}
+}
+
+@keyframes denyut{
+0%,100%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="love">
+
+🌸🌸🌸&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌸🌸🌸<br>
+🌸🌸🌸🌸&nbsp;&nbsp;🌸🌸🌸🌸<br>
+🌸🌸🌸🌸🌸🌸🌸🌸🌸<br>
+&nbsp;🌸🌸🌸🌸🌸🌸🌸<br>
+&nbsp;&nbsp;🌸🌸🌸🌸🌸<br>
+&nbsp;&nbsp;&nbsp;🌸🌸🌸<br>
+&nbsp;&nbsp;&nbsp;&nbsp;🌸
+
+</div>
+
+</body>
+  </html>
